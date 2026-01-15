@@ -1,0 +1,129 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #f5f6f7;
+}
+li{
+    display: inline-block;
+}
+.img{
+    width: 50px;
+    height: 50px;
+    margin-left: 70px;
+}
+li{
+    float: left;
+}
+.container{
+    padding: 20px;
+}
+.container:hover{
+    background-color: green;
+}
+.input{
+    margin-top: 15px;
+    width: 200px;
+    height: 30px;
+    padding: 5px;
+    border-radius: 15px;
+}
+.body{
+    position: relative;
+}
+.ellipsis{
+    margin-top: 20px;
+    border: none;
+    border-radius: 50%;
+    padding: 3px;
+}
+.ellipsis:hover{
+    background-color: gray;
+}
+.sign{
+    margin-left: 650px;
+    margin-top: 14px;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: green;
+    color: white;
+}
+.html{
+    position: sticky;
+    height: 50px;
+    background-color: #282a35;
+    margin-top: 40px;
+}
+#wrapper{
+    padding-left: 50px;
+    overflow-y: hidden;
+}
+#ahh:hover{
+    background-color: black;
+    color: white;
+}
+#ahh:active{
+    background-color: lime;
+    color: white;
+}
+#ahh{
+    outline: none;
+    background-color: #282a35;
+    color: white;
+    padding: 15px;
+    border: none;
+}
+.Wrapper_contain{
+    display: inline-block;
+    position: sticky;
+    background-color: #e7e9eb;
+    width: 250px;
+    margin-left: 90px;
+    position: absolute;
+}
+p{
+    font-size: 10px;
+    padding-left: 25px;
+}
+.sad{
+    position: sticky;
+}
+.sadest{
+    margin-left: 400px;
+    position: absolute;
+}
+.dsadsa{
+    margin-top: 10px;
+    font-size: 20px;
+    border-radius: 10px;
+    border: none;
+    background-color: lime;
+    width: 80px;
+    height: 50px;
+    margin-left: 1000px;
+}
+.dsadsa:hover{
+    background-color: green;
+}
+.amir{
+    margin-top: 10px;
+    font-size: 20px;
+    border-radius: 10px;
+    border: none;
+    background-color: lime;
+    width: 100px;
+    height: 50px;
+}
+.amir:hover{
+    background-color: green;
+}
+p:hover{
+   background-color: gray;
+}
+.strong{
+    font-size: 20px;
+    
+}

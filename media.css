@@ -1,0 +1,379 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+header {
+  width: 1900px;
+  height: 917px;
+}
+.image {
+  width: 1900px;
+  height: 919px;
+  display: inline;
+}
+.home {
+  margin-left: 900px;
+  margin-top: -919px;
+}
+#h1s {
+  color: white;
+}
+.About {
+  margin-left: 1020px;
+  margin-top: -37px;
+}
+.Blog {
+  margin-left: 1150px;
+  margin-top: -37px;
+}
+.Pages {
+  margin-left: 1250px;
+  margin-top: -37px;
+}
+.Contact {
+  margin-left: 1370px;
+  margin-top: -37px;
+}
+.Cart {
+  margin-left: 1520px;
+  margin-top: -37px;
+}
+.quote {
+  background-color: #ff4d01;
+  color: white;
+  width: 129px;
+  height: 54px;
+  border: none;
+  font-size: 15px;
+  margin-left: 1680px;
+  margin-top: -90px;
+}
+.quote:hover {
+  background-color: white;
+  color: #ff4d01;
+  transition: 1s;
+}
+.we {
+  margin-left: 530px;
+  font-size: 100px;
+  margin-top: 100px;
+}
+.p {
+  font-size: 25px;
+  margin-top: 30px;
+  margin-left: 560px;
+}
+.button {
+  background-color: #ff4d01;
+  color: white;
+  width: 200px;
+  height: 100px;
+  border: none;
+  font-size: 25px;
+  margin-top: 50px;
+  margin-left: 700px;
+}
+.button:hover {
+  background-color: white;
+  color: #ff4d01;
+  transition: 1s;
+}
+.buton {
+  background-color: transparent;
+  color: white;
+  width: 200px;
+  height: 100px;
+  border: white, 2px solid;
+  font-size: 25px;
+  margin-left: 50px;
+}
+.buton:hover {
+  background-color: #ff4d01;
+  color: white;
+  transition: 1s;
+  border: white 2px solid;
+}
+.IMAGE {
+  display: inline-block;
+  height: 681.359375px;
+  width: 478.625px;
+  margin-top: -180px;
+  margin-left: 20px;
+}
+.stcontainer {
+  width: 1900px;
+  height: 810px;
+  padding: 100px;
+}
+.orange {
+  width: 204px;
+  height: 204px;
+  border: #ff4d01, 3px solid;
+}
+.red {
+  font-size: 25px;
+  margin-left: 550px;
+  margin-top: -685px;
+  color: #ff4d01;
+}
+.reliable {
+  font-size: 50px;
+  margin-left: 550px;
+  margin-top: 30px;
+}
+.loremst {
+  margin-top: 30px;
+  margin-left: 550px;
+  font-size: 20px;
+  color: #605e5d;
+}
+.outside {
+  font-size: 70px;
+  margin-left: 40px;
+}
+.plus {
+  margin-top: -95px;
+  font-size: 70px;
+  color: #ff4d01;
+}
+.inside {
+  margin-left: 10px;
+  font-size: 17px;
+  color: #605e5d;
+}
+.outsided {
+  margin-left: -400px;
+  font-size: 70px;
+}
+.plust {
+  color: #ff4d01;
+  margin-left: -330px;
+  font-size: 70px;
+  margin-top: -80px;
+}
+.insided {
+  color: #605e5d;
+  margin-left: -390px;
+  font-size: 17px;
+}
+.contain {
+  margin-top: 80px;
+  display: inline;
+}
+.wrap {
+  margin-top: 80px;
+  display: inline;
+  margin-left: 500px;
+}
+.plusd {
+  color: #ff4d01;
+  margin-left: -209px;
+  font-size: 70px;
+  margin-top: -100px;
+}
+.insidet {
+  color: #605e5d;
+  margin-left: -200px;
+  font-size: 17px;
+}
+.outsidet {
+  margin-left: -170px;
+  font-size: 70px;
+}
+.four {
+  margin-top: 80px;
+}
+.wrapper {
+  justify-content: space-between;
+  margin-left: 550px;
+  height: 100px;
+  width: 600px;
+  display: flex;
+}
+.butson {
+  background-color: transparent;
+  color: black;
+  width: 200px;
+  height: 80px;
+  border: black, 2px solid;
+  font-size: 17px;
+  margin-left: 550px;
+  margin-top: 148px;
+}
+.butson:hover {
+  background-color: black;
+  color: white;
+  transition: 1s;
+  border: white, 2px solid;
+}
+.ndcontainer {
+  margin-top: 50px;
+  width: 1900px;
+  height: 1119px;
+}
+.first {
+  color: #ff4d01;
+  margin-left: 120px;
+  font-size: 25px;
+}
+.A {
+  display: inline;
+  margin-top: 10px;
+  margin-left: 110px;
+  font-size: 40px;
+}
+.buttons {
+  background-color: #ff4d01;
+  color: white;
+  width: 200px;
+  height: 100px;
+  border: none;
+  font-size: 25px;
+  margin-top: 50px;
+  margin-left: 700px;
+  display: inline;
+}
+.buttons:hover {
+  background-color: white;
+  color: #ff4d01;
+  transition: 1s;
+  border: black 2px, solid;
+}
+.butons {
+  background-color: white;
+  color: black;
+  width: 200px;
+  height: 100px;
+  border: black, 2px solid;
+  font-size: 25px;
+  margin-left: 50px;
+  display: inline;
+}
+.butons:hover {
+  background-color: black;
+  color: white;
+  transition: 1s;
+  border: white, 2px solid;
+}
+.one {
+  width: 400px;
+  height: 300px;
+  margin-top: 100px;
+  margin-left: 200px;
+}
+.seven {
+  margin-top: 40px;
+  font-size: 40px;
+}
+.eight {
+  margin-top: 10px;
+  color: #605e5d;
+}
+.black {
+  width: 30px;
+  height: 30px;
+  background-color: black;
+  margin-top: 25px;
+}
+.something {
+  font-size: 15px;
+}
+.two {
+  width: 400px;
+  height: 300px;
+  margin-top: -300px;
+  margin-left: 700px;
+}
+.three {
+  width: 400px;
+  height: 300px;
+  margin-top: -300px;
+  margin-left: 1200px;
+}
+.rdcontainer {
+  margin-top: 100px;
+  width: 1900px;
+  height: 545px;
+}
+.rdcontainer > img {
+  width: 1900px;
+  height: 545;
+}
+.nine {
+  margin-left: 200px;
+  margin-top: -500px;
+  font-size: 54px;
+}
+.ten {
+  font-size: 20px;
+  margin-top: 10px;
+  color: #605e5d;
+  margin-left: 200px;
+}
+.buttod {
+  background-color: #ff4d01;
+  color: white;
+  width: 200px;
+  height: 100px;
+  border: none;
+  font-size: 25px;
+  margin-top: 50px;
+  margin-left: 200px;
+}
+.buttod:hover {
+  background-color: white;
+  color: #ff4d01;
+  transition: 1s;
+}
+.butod {
+  background-color: transparent;
+  color: white;
+  width: 200px;
+  height: 100px;
+  border: white, 2px solid;
+  font-size: 25px;
+  margin-left: 50px;
+}
+.butod:hover {
+  background-color: #ff4d01;
+  color: white;
+  transition: 1s;
+  border: white 2px solid;
+}
+.ehh {
+  margin-top: 174px;
+  margin-left: 400px;
+}
+.co4ntainer {
+  width: 1900px;
+  height: 534px;
+}
+.hh {
+  margin-left: 150px;
+  margin-top: -26px;
+}
+.firsts {
+  color: #ff4d01;
+  margin-left: 800px;
+  margin-top: -490px;
+}
+.new {
+  margin-left: 800px;
+  font-size: 50px;
+}
+.lorem {
+  margin-top: 25px;
+  margin-left: 800px;
+  font-size: 20px;
+  color: #605e5d;
+}
+.imag {
+  margin-top: 20px;
+  margin-left: 800px;
+}
+.over {
+  font-size: 20px;
+  margin-top: -23px;
+  margin-left: 816px;
+}

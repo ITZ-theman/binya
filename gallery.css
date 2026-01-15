@@ -1,0 +1,357 @@
+*{
+  margin-left: 10px;
+  box-sizing: border-box;
+  padding: 0;
+  margin-right: 0px;
+}
+.container{
+  display: flex;
+  height: 30px;
+}
+.st{
+  font-size: 30px;
+  margin-top: -6px;
+  margin-left: -0.3px;
+}
+.image{
+  width: 38px;
+  height: 38px;
+  margin-top: -6px;
+  margin-left: 30px;
+}
+.ind{
+  background-color: #F7F7F8;
+  padding-left: 30px;
+  border: none;
+  outline: none;
+  border-radius: 70px;
+  width: 200px;
+  margin-top: -100px; 
+  margin-left: 500px;
+  height: 32px;
+}
+.NOrmal{
+  margin-top: 1px;
+  margin-left: -193px;
+}
+.ist3{
+  width: 32px;
+  margin-top: -2px;
+  margin-left: 10px;
+}
+.ist2{
+  width: 32px;
+  margin-left: 10px;
+  margin-top: -2px;
+}
+.ist1{
+  margin-left: 200px;
+  width: 32px;
+  margin-top: -10px;
+}
+.min{
+  margin-left: 200px;
+}
+#ist{
+  margin-top: 5px;
+}
+.button{
+    color: lightslategray;
+    font-size: 20px;
+    width: 130px;
+    border-radius: 30px;
+    border: none;
+    outline: none;
+    margin-left: 10px;
+}
+.button > img{
+    padding-right: 20px;
+}
+.Users{
+    margin-left: 485px;
+}
+.button:hover{
+    background-color: aqua;
+    color: white;
+}
+.plan{
+    background-color: #FFFFFF;
+    Width: 280px;
+    Height:50px;
+    border-radius: 5px;
+}
+.container1{
+    margin-top: 10px;
+    padding-top: 10px;
+    border-radius: 10px;
+    height: 870px;
+    width: 350px;
+    background-color: #F7F7F8;
+}
+.plan > img{
+    margin-left: 0px;
+}
+.plan > pre{
+    display: inline-block;
+    margin-top: -10px;
+    font-size: 30px;
+}
+#image1{
+    margin-left: 57.6px;
+}
+.plan1{
+    border-radius: 5px;
+    margin-top: 10px;
+    background-color: #FFFFFF;
+    height: 280px;
+    width: 330px;
+}
+.plan1 > pre{
+    margin-top: -1px;
+    font-size: 20px;
+}
+.plan1 > img{
+    margin-top: 10px;
+}
+.plan1 > div{
+    border-radius: 5px;
+    background-color: #4DB24D;
+    width: 45px;
+    height: 5px;
+}
+.same{
+    color: lightslategray;
+    font-size: 16px;
+}
+.plan2{
+    border-radius: 5px;
+    margin-top: 10px;
+    background-color: #FFFFFF;
+    height: 200px;
+    width: 330px;
+    padding-top: 5px;
+}
+.plan2 > pre{
+    font-size: 20px;
+}
+.plan2 > div{
+    border-radius: 5px;
+    background-color: #4339F2;
+    width: 45px;
+    height: 5px;
+}
+.plan2 > strong + img{
+    margin-top: 30px;
+}
+.id1{
+    margin-top: 20px;
+}
+.plan2 > input{
+    border-color: dimgrey;
+    border-radius: 10px;
+    height: 23px;
+    width: 23px;
+}
+.plan3{
+    border: 0.73px dashed #D4D6D9;
+    border-radius: 5px;
+    margin-top: 10px;
+    background-color: #FFFFFF;
+    width: 330px;
+    height: 40px;
+    padding-top: 3px;
+}
+.plan3 > pre{
+    display: inline;
+    font-size: 25px;
+}
+.plan3 > img{
+    margin-top: 5px;
+    margin-left: 20px;
+}
+.container2{
+    margin-top: -870px;
+    margin-left: 390px;
+    padding-top: 10px;
+    border-radius: 10px;
+    height: 870px;
+    width: 350px;
+    background-color: #F7F7F8;
+}
+.plan4{
+    border-radius: 5px;
+    margin-top: 10px;
+    background-color: #FFFFFF;
+    height: 140px;
+    width: 330px;
+    padding-top: 5px;
+}
+.plan4 > pre{
+    display: inline;
+    font-size: 20px;
+}
+.plan4 > div{
+    border-radius: 5px;
+    background-color: #4DB24D;
+    width: 45px;
+    height: 5px;
+}
+.plan4   > strong + img{
+    margin-top: 30px;
+}
+.id2{ 
+    margin-left: 30px;
+    margin-top: 10px;
+}
+.container3{
+    margin-top: -870px;
+    margin-left: 770px;
+    padding-top: 10px;
+    border-radius: 10px;
+    height: 760px;
+    width: 350px;
+    background-color: #F7F7F8;
+}
+.plan5{
+    background-color: #FFFFFF;
+    Width: 330px;
+    Height:50px;
+    border-radius: 5px;
+}
+.plan5 > img{
+    margin-left: 0px;
+}
+.plan5 > pre{
+    display: inline-block;
+    margin-top: -10px;
+    font-size: 20px;
+}
+#image2{
+    margin-left: 45px;
+}
+.plan6{
+    border-radius: 5px;
+    margin-top: 10px;
+    background-color: #FFFFFF;
+    height: 140px;
+    width: 330px;
+    padding-top: 5px;
+}
+.plan6 > pre{
+    display: inline;
+    font-size: 20px;
+}
+.plan6 > div{
+    border-radius: 5px;
+    background-color: #E95050;
+    width: 45px;
+    height: 5px;
+}
+.plan6   > strong + img{
+    margin-top: 30px;
+}
+.plan7{
+    border-radius: 5px;
+    margin-top: 10px;
+    background-color: #FFFFFF;
+    height: 260px;
+    width: 330px;
+}
+.plan7 > pre{
+    margin-top: -1px;
+    font-size: 20px;
+}
+.plan7 > img{
+    margin-top: 10px;
+}
+.plan7 > div{
+    border-radius: 5px;
+    background-color: #E95050;
+    width: 45px;
+    height: 5px;
+}
+.plan8{
+    border-radius: 5px;
+    margin-top: 10px;
+    background-color: #FFFFFF;
+    height: 200px;
+    width: 330px;
+    padding-top: 5px;
+}
+.plan8 > pre{
+    font-size: 20px;
+}
+.plan8 > div{
+    border-radius: 5px;
+    background-color: #E95050;
+    width: 45px;
+    height: 5px;
+}
+.plan8 > strong + img{
+    margin-top: 30px;
+}
+.plan8 > input{
+    border-color: dimgrey;
+    border-radius: 10px;
+    height: 23px;
+    width: 23px;
+}
+.container4{
+    margin-top: -760px;
+    margin-left: 1150px;
+    padding-top: 10px;
+    border-radius: 10px;
+    height: 820px;
+    width: 350px;
+    background-color: #F7F7F8;
+}
+.plan9{
+    border-radius: 5px;
+    margin-top: 10px;
+    background-color: #FFFFFF;
+    height: 150px;
+    width: 330px;
+    padding-top: 5px;
+}
+.plan9 > pre{
+    font-size: 20px;
+}
+.plan9 > div{
+    border-radius: 5px;
+    background-color: #4339F2;
+    width: 45px;
+    height: 5px;
+}
+.plan9 > strong + img{
+    margin-top: 30px;
+}
+.plan9 > input{
+    border-color: dimgrey;
+    border-radius: 10px;
+    height: 23px;
+    width: 23px;
+}
+#same{
+    background-color: #2D68A2;
+}
+.container5{
+    margin-top: -830px;
+    margin-left: 1500px;
+}
+.plan10{
+    border: 0.73px dashed #D4D6D9;
+    border-radius: 5px;
+    margin-top: 10px;
+    background-color: #FFFFFF;
+    width: 270px;
+    height: 40px;
+    padding-top: 3px;
+}
+.plan10 > pre{
+    display: inline;
+    font-size: 25px;
+}
+.plan10 > img{
+    margin-top: 5px;
+    margin-left: 20px;
+}

@@ -1,0 +1,120 @@
+body{
+    background-color: lightgray;
+}
+.container{
+    background-color: white;
+    position: relative;
+    height: 100px;
+}
+.Imga{
+    margin-left: 200px;
+}
+.CSA{
+    margin-top: 10px;
+    position: absolute;
+    color: dimgray;
+}
+.CSA:hover{
+    color: black;
+}
+#CSA{
+    margin-top: 10px;
+    position: absolute;
+    margin-left: 50px;
+}
+#Ces{
+    margin-left: 125px;
+}
+#Cse{
+    margin-left: 230px;
+}
+#Sec{
+    margin-left: 330px;
+}
+#Esc{
+    margin-top: 10px;
+    border-radius: 3px;
+    background-color: white;
+    border-color: cyan;
+    position: absolute;
+    margin-left: 580px;
+    color: cyan;
+}
+#Esc:hover{
+    background-color: cyan;
+    color: white;
+    border-color: cyan;
+}
+#Ecs{
+    margin-top: 10px;
+    border-radius: 3px;
+    background-color: white;
+    border-color: lime;
+    position: absolute;
+    margin-left: 640px;
+    color: lime;
+}
+#Ecs:hover{
+    background-color: lime;
+    color: white;
+    border-color: lime;
+}
+.class{
+    margin-top: 20px;
+    background-color: white;
+    width: 900px;
+    height: 300px;
+    margin-left: 200px;
+}
+.unut{
+    color: white;
+    background-color: darkblue;
+    height: 60px;
+}
+.unut > a{
+    font-size: 10px;
+    position: absolute;
+    margin-top: 25px;
+    color: white;
+    margin-left: 700px;
+}
+.unut > strong{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 30px;
+    position: absolute;
+    margin-top: 13px;
+    margin-left: 30px;
+}
+.label{
+    height: 240px;
+}
+.laber{
+    margin-left: 30px;
+}
+#but{
+    font-size: 20px;
+    width: 150px;
+    height: 40px;
+    color: aliceblue;
+    border: 1;
+    border-radius: 3px;
+    background-color: lime;
+}
+.login{
+    background-color: #f4f4f4;
+    height: 40px;
+}
+.fa-circle-question{
+    position: absolute;
+    margin-top: 10px;
+    margin-left: 30px;
+}
+.fa-circle-question > a{
+    color: black;
+}
+.fa-circle-question > a:hover{
+    color: darkolivegreen;
+}
+.wrapper{
+    height: 1300px;
+}

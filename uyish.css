@@ -1,0 +1,242 @@
+body{
+    position: relative;
+}
+.contain{
+    width: 50px;
+    background-color: white;
+    position: relative;
+}
+.contain > h1{
+    color: pink;
+    left: 20px;
+    top: -18px;
+    position: absolute;
+    display: inline;
+}
+.contain > i{
+    display: inline;
+    font-size: 20px;
+}
+#contai{
+    position: absolute;
+    margin-left: 1000px;
+}
+#contain{
+    display: inline;
+    margin-left: 1030px;
+}
+.create{
+    border-radius: 5px;
+    display: inline-block;
+    top: 0px;
+    position: absolute;
+    margin-left: 1070px;
+}
+.fa-magnifying-glass{
+    display: inline-block;
+    top: 0px;
+    position: absolute;
+    margin-left: 1210px;
+}
+.div1{
+    display: inline-block;
+    margin-top: 50px;
+    width: 200px;
+}
+.fa-circle{
+    font-size: 50px;
+}
+.wrapper{
+    margin-left: 100px;
+    margin-top: -450px;
+    position: absolute;
+    border-radius: 10px;
+    width: 400px;
+    height: 500px;
+    background-color: dimgray;
+}
+.wrapper > img{
+    background-color: pink;
+    width: 400px;
+    height: 200px;
+    border-radius: 10px;
+}
+.contain_wrapper{
+    position: relative;
+    margin-left: 200px;
+    width: 1500px;
+    background-color: dimgrey;
+    margin-top: -50px;
+}
+.wrapper > h1, p, button{
+    margin: 50px;
+}
+.wrapper > button{
+    top: 350px;
+    position: absolute;
+    height: 50px;
+    width: 250px;
+    border-radius: 10px;
+    outline: pink;
+    border-color: pink;
+    color: pink;
+}
+.wrapper > p{
+    color: darkgray;
+}
+.wrapper2{
+    margin-left: 600px;
+    margin-top: -450px;
+    position: absolute;
+    border-radius: 10px;
+    width: 400px;
+    height: 500px;
+    background-color: dimgray;
+}
+.wrapper2 > img{
+    background-color: pink;
+    width: 400px;
+    height: 200px;
+    border-radius: 10px;
+}
+.wrapper2 > h1, p, button{
+    margin: 50px;
+}
+.wrapper2 > button{
+    top: 350px;
+    position: absolute;
+    height: 50px;
+    width: 250px;
+    border-radius: 10px;
+    outline: pink;
+    border-color: pink;
+    color: pink;
+}
+.wrapper2 > p{
+    color: darkgray;
+}
+.wrapper3{
+    margin-left: 1100px;
+    margin-top: -450px;
+    position: absolute;
+    border-radius: 10px;
+    width: 400px;
+    height: 500px;
+    background-color: dimgray;
+}
+.wrapper3 > img{
+    background-color: pink;
+    width: 400px;
+    height: 200px;
+    border-radius: 10px;
+}
+.wrapper3 > h1, p, button{
+    margin: 50px;
+}
+.wrapper3 > button{
+    top: 350px;
+    position: absolute;
+    height: 50px;
+    width: 250px;
+    border-radius: 10px;
+    outline: pink;
+    border-color: pink;
+    color: pink;
+}
+.wrapper3 > p{
+    color: darkgray;
+}
+.wrapper4{
+    margin-left: 100px;
+    margin-top: 100px;
+    position: absolute;
+    border-radius: 10px;
+    width: 400px;
+    height: 500px;
+    background-color: dimgray;
+}
+.wrapper4 > img{
+    background-color: pink;
+    width: 400px;
+    height: 200px;
+    border-radius: 10px;
+}
+.wrapper4 > h1, p, button{
+    margin: 50px;
+}
+.wrapper4 > button{
+    top: 350px;
+    position: absolute;
+    height: 50px;
+    width: 250px;
+    border-radius: 10px;
+    outline: pink;
+    border-color: pink;
+    color: pink;
+}
+.wrapper4 > p{
+    color: darkgray;
+}
+.wrapper5{
+    margin-left: 600px;
+    margin-top: 100px;
+    position: absolute;
+    border-radius: 10px;
+    width: 400px;
+    height: 500px;
+    background-color: dimgray;
+}
+.wrapper5 > img{
+    background-color: pink;
+    width: 400px;
+    height: 200px;
+    border-radius: 10px;
+}
+.wrapper5 > h1, p, button{
+    margin: 50px;
+}
+.wrapper5 > button{
+    top: 350px;
+    position: absolute;
+    height: 50px;
+    width: 250px;
+    border-radius: 10px;
+    outline: pink;
+    border-color: pink;
+    color: pink;
+}
+.wrapper5 > p{
+    color: darkgray;
+}
+.wrapper6{
+    margin-left: 1100px;
+    margin-top: 100px;
+    position: absolute;
+    border-radius: 10px;
+    width: 400px;
+    height: 500px;
+    background-color: dimgray;
+}
+.wrapper6 > img{
+    background-color: pink;
+    margin-left: 0px;
+    width: 400px;
+    height: 200px;
+    border-radius: 10px;
+}
+.wrapper6 > h1, p, button{
+    margin: 50px;
+}
+.wrapper6 > button{
+    top: 350px;
+    position: absolute;
+    height: 50px;
+    width: 250px;
+    border-radius: 10px;
+    outline: pink;
+    border-color: pink;
+    color: pink;
+}
+.wrapper6 > p{
+    color: darkgray;
+}

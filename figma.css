@@ -1,0 +1,279 @@
+.container > p{
+    padding: 10px;
+    margin-left: 200px;
+    font-size: 20px;
+}
+.container{
+    height: 50px;
+}
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.c2ontainer{
+    z-index: 1;
+   position: absolute;
+}
+button{
+    outline: black;
+}
+.image{
+    height: 540px;
+    width: 1536px;
+    position: absolute;
+}
+.contain_wrapper{
+    background-color:firebrick;
+    height: 540px;
+    width: 1536px;
+    position: relative;
+}
+.John{
+    margin-top: 170px;
+    margin-left: 450px;
+    color: white;
+    font-size: 40px;
+}
+.John2{
+    margin-left: 450px;
+    font-size: 30px;
+    border-color: white;
+    background: none; 
+    width: 200px;
+    height: 70px;
+    color: white;
+}
+.cs2{
+    border-color: white;
+    font-size: 30px;
+    margin-left: 20px;
+    background: none;
+    width: 200px;
+    height: 70px;
+    color: white;
+}
+.John3{
+    margin-left: 450px;
+    color: white;
+    font-size: 40px;
+}
+.Portfolio{
+    position: relative;
+    background-color:  #ededed;
+    Width: 1536px;
+    Height: 550px;
+}
+.Wrapper_contain{
+    position: absolute;
+    width: 600px;
+    height: 30px;
+    background-color: gray;
+    margin-left: 713px;
+    margin-top: 300px;
+}
+.lorem{
+    font-size: 20px;
+    margin-left: 515px;
+    position: absolute;
+    top: 100px;
+    color: #959595;
+}
+.ican{
+    font-size: 40px;
+    margin-left: 30px;
+    margin-top: 90px;
+    float: left;
+    color: #8e8e8e;
+}
+.Wrapper_contain2{
+    position: absolute;
+    width: 600px;
+    height: 30px;
+    background-color: gray;
+    margin-top: 30px;
+}
+.Wrapper_contain3{
+    margin-top: -18.3px;
+    margin-left: 500px;
+    width: 100px;
+    height: 30px;
+    background-color: white;
+}
+.Wrapper_contain4{
+    position: absolute;
+    width: 600px;
+    height: 30px;
+    background-color: gray;
+    margin-top: 90px;
+}
+.Wrapper_contain5{
+    margin-top: -18.2px;
+    margin-left: 400px;
+    width: 200px;
+    height: 30px;
+    background-color: white;
+}
+.Wrapper_contain6{
+    position: absolute;
+    width: 600px;
+    height: 30px;
+    background-color: gray;
+    margin-top: 140px;
+}
+.Wrapper_contain7{
+    margin-top: -18.2px;
+    margin-left: 200px;
+    width: 400px;
+    height: 30px;
+    background-color: white;
+}
+.ASAP{
+    position: relative;
+    background-color: #ededed;
+    width: 1536px;
+    height: 500px;
+}
+.container2{
+    width: 1536px;
+    height: 350px;
+}
+.container5{
+    position: absolute;
+    width: 430px;
+    height: 350px;
+}
+.container6{
+    margin-left: 430px;
+    position: absolute;
+    width: 600px;
+    height: 350px;
+}
+.container7{
+    position: absolute;
+    width: 505px;
+    height: 350px;
+    margin-left: 1030px;
+}
+.container3{
+    width: 1536px;
+    height: 350px;
+}
+.container8{
+    position: absolute;
+    width: 768px;
+    height: 350px;
+}
+.container9{
+    position: absolute;
+    width: 768px;
+    height: 350px;
+    margin-left: 768px;
+}
+.container4{
+    width: 1536px;
+    height: 350px;
+}
+.container10{
+    position: absolute;
+    width: 512px;
+    height: 350px;
+}
+.container11{
+    margin-left: 512px;
+    position: absolute;
+    width: 512px;
+    height: 350px;
+}
+.container12{
+    margin-left: 1024px;
+    position: absolute;
+    width: 512px;
+    height: 350px;
+}
+.container15{
+    width: 1536px;
+    height: 350px;
+}
+.container13{
+    position: absolute;
+    width: 768px;
+    height: 350px;
+}
+.container14{
+    position: absolute;
+    width: 768px;
+    height: 350px;
+    margin-left: 768px;
+}
+.prores{
+    margin-left: 100px;
+    margin-top: 50px;
+}
+.prores > p{
+    color: gray;
+    font-size: 20px;
+}
+.chelesa{
+    width: 1536px;
+    height: 100px;
+}
+.NAME2{
+    position: absolute;
+    top: 160px;
+    left: 800px;
+    width: 400px;
+    height: 50px;
+    outline: none;
+    border: none;
+}
+.NAME{
+    position: absolute;
+    top: 110px;
+    left: 800px;
+    width: 400px;
+    height: 50px;
+    outline: none;
+    border: none;
+}
+.NAME3{
+    position: absolute;
+    top: 210px;
+    left: 800px;
+    width: 400px;
+    height: 50px;
+    outline: none;
+    border: none;
+}
+.NAME4{
+    position: absolute;
+    top: 260px;
+    left: 800px;
+    width: 400px;
+    height: 50px;
+    outline: none;
+    border: none;
+}
+.ASAP > button{
+    position: absolute;
+    top: 310px;
+    left: 800px;
+    width: 100px;
+    height: 50px;
+    outline: none;
+    border: none;
+    background-color: 	#d1d1d1;
+    color: white;
+}
+.ASAP > h1{
+    position: absolute;
+    left: 300px;
+    top: 50px;
+    color: #696969;
+}
+.ASAP > p{
+    position: absolute;
+    top: 150px;
+    left: 300px;
+    color: #b1b1b1;
+}

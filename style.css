@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: cyan;
+}
+.wrapper_contain{
+    margin-left: 50px;
+    border-radius: 10px;
+    margin-top: 50px;
+    width: 300px;
+    background-color: white;
+}
+.list > div{
+    background-color: cyan;
+    display: none;
+    width: 800px;
+}
+.list:hover > div{
+    display: block;
+}
+.list > div > ul{
+    width: 50px;
+    margin-left: 50px;
+    background-color: white;
+}
+#ide:hover{
+    background-color: blue;
+    color: white;
+}
+.env:hover{
+    background-color: blue;
+    color: white;
+}
+.idev > div{
+    display: none;
+}
+.us{
+    border-radius: 10px;
+    background-color: white;
+}
+.idev:hover >div{
+    display: block;
+}

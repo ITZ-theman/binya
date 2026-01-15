@@ -1,0 +1,22 @@
+body {
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.widths>strong {
+  color: dimgray;
+  padding: 30px;
+  font-size: 13px;
+}
+
+.widths>label {
+  color: cyan;
+}
+
+.widths>button:first-child {
+  border-radius: 5px;
+  background-color: white;
+  border-color: aqua;
+}
+
+.widths>button:hover {}

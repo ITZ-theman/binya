@@ -1,0 +1,128 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+body{
+    position: relative;
+}
+.left{
+    position: sticky;
+    top: 0;
+    width: 50px;
+}
+.left > img, i{
+    padding-left: 30px;
+    padding-top: 30px;
+}
+.left > i{
+    margin-left: 4px;
+    font-size: 30px;
+}
+.header{
+    margin-top: -1200px;
+    position: sticky;
+    top: 0;
+    padding: 20px;
+    margin-left: 100px;
+}
+.fa-gear{
+    margin-top: 500px;
+}
+.header > input{
+    font-size: 20px;
+    height: 40px;
+    border: none;
+    border-radius: 5px;
+    background-color: #f1f1f1;
+    width: 1700px;
+}
+.fa-circle-user{
+    margin-top: -30px;
+    position: absolute;
+    font-size: 50px;
+}
+.fa-circle-user > div > p{
+    font-size: 15px;
+}
+.fa-circle-user > div > i{
+    margin-left: -150px;
+    margin-top: -110px;
+    font-size: 100px;
+}
+.fa-circle-user > div{
+    border-radius: 10px;
+    box-shadow: 0px 0px 5px;
+    width: 300px;
+    height: 400px;
+    display: none;
+}
+.fa-circle-user:hover > div{
+    background-color: white;
+    margin-left: -300px;
+    display: inline-block;
+}
+.now{
+    color: lightgray;
+    margin-top: 20px;
+    margin-right: 210px;
+}
+.vv{
+    margin-left: 35px;
+    font-size: 50px;
+    margin-top: -70px;
+}
+.priv{
+    color: lightgray;
+    font-size: 10px;
+    margin-top: 5px;
+    margin-left: 40px;
+}
+.vvv{
+    color: lightgray;
+    margin-left: 40px;
+}
+.business{
+    margin-left: -80px;
+    margin-top: 60px;
+}
+.accounts{
+    color: lightgray;
+    margin-top: 50px;
+    margin-left: -140px;
+}
+.add{
+    margin-top: -30px;
+    margin-left: -55px;
+}
+.Exit{
+    margin-top: -30px;
+    margin-left: -235px;
+}
+.Exit:hover{
+    border-radius: 5px;
+    padding-right: 240px;
+    height: 20px;
+    margin-left: 1px;
+    width: 300px;
+    background-color: #f1f1f1;
+}
+.src{
+    margin-right: 300px;
+    height: 70px;
+    width: 70px;
+}
+.same{
+    padding: 20px;
+    border-radius: 30px;
+    margin-left: 100px;
+    margin-top: 90px;
+    height: 600px;
+    width: 500px;
+}
+.same:hover{
+    background-image: linear-gradient(to bottom, gray, white);
+}
+#ide{
+    margin-top: 400px;
+}

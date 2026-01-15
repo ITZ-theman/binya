@@ -1,0 +1,97 @@
+
+body{
+    background-color: rgb(232, 233, 233);
+    position: relative;
+}
+.header{
+    margin-left: 40px;
+    margin-top: 20px;
+}
+.prosche{
+    margin-left: 800px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+.fa-user{
+    margin-left: 1350px;
+}
+.lore{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-left: 40px;
+    font-size: 40px;
+    position: absolute;
+}
+.L2{
+    width: 300px;
+    margin-left: 40px;
+}
+.fa-plus{
+    margin-left: 194px;
+}   
+.fa-plus7{
+    margin-left: 244px;
+}
+.fa-plus6{
+    margin-left: 241px;
+}
+.fa-plus67{  
+    margin-left: 220px;
+}
+div{
+    display: inline-block;
+}
+.lt{
+    margin-left: 600px;
+    display: inline;
+}
+i{
+    display: inline-block;
+}
+.v{
+        margin-left: 400px;
+}
+h1{
+   font-size: 50px;
+}
+.Reret{
+    outline: black;
+    background-color: white;
+    color: black;
+    width: 200px;
+    height: 30px;
+}
+.LClass{
+    position: relative;
+    width: 425px;
+    border-radius: 10px;
+    background-color: white;
+    margin-left: 400px;
+    height: 900px;
+}
+img{
+    width: 400px;
+}
+#fsa{
+    display: inline;
+    outline: white;
+    border-radius: 5px;
+    background-color: black;
+    color: white;
+}
+#sad{
+    outline: black;
+    border-radius: 5px;
+    background-color: white;
+    margin-left: 20px;
+}
+.mine{
+    width: 200px;
+    height: 40px;
+}
+#class1{
+    margin-top: 10px;
+}
+.button{
+    margin-top: 30px;
+    margin-left: 10px;
+}
