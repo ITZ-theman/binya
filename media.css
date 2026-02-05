@@ -396,3 +396,247 @@ header {
   font-size: 20px;
   color: #605e5d;
 }
+.wrapped {
+  justify-content: space-between;
+  margin-left: 200px;
+  margin-top: -50px;
+  height: 100px;
+  width: 600px;
+  display: flex;
+}
+.plustd {
+  color: #ff4d01;
+  margin-left: -300px;
+  font-size: 70px;
+  margin-top: -80px;
+}
+.insidedt {
+  color: #605e5d;
+  margin-left: -380px;
+  font-size: 17px;
+}
+.co6ntainer {
+  margin-top: 200px;
+  width: 1900px;
+  height: 989px;
+}
+.firsted {
+  color: #ff4d01;
+  margin-left: 150px;
+  font-size: 25px;
+}
+.im {
+  margin-top: 50px;
+  margin-left: 250px;
+}
+.i {
+  margin-left: 260px;
+}
+.los {
+  color: white;
+  font-size: 35px;
+  margin-top: -300px;
+  margin-left: 300px;
+}
+.classs {
+  margin-left: 280px;
+  font-size: 20px;
+  margin-top: 20px;
+  color: #989899;
+}
+#Rectangle {
+  margin-top: -100px !important;
+  margin-left: 280px;
+}
+.freddy {
+  margin-top: 50px;
+  margin-left: -500px;
+}
+.div {
+  margin-top: -545px;
+  margin-left: 800px;
+}
+.qora {
+  margin-left: 850px;
+  margin-top: 150px;
+  border: black, 2px solid;
+  width: 50px;
+  height: 50px;
+}
+.sabzi {
+  margin-left: 930px;
+  margin-top: -50px;
+  background-color: #ff4d01;
+  width: 50px;
+  height: 50px;
+}
+.qora:hover {
+  transition: 1s;
+  background-color: #605e5d;
+}
+.sabzi:hover {
+  transition: 1s;
+  background-color: orange;
+}
+.Ab {
+  display: inline;
+  font-size: 40px;
+  margin-left: 150px;
+}
+.buttoned {
+  background-color: #ff4d01;
+  color: white;
+  width: 200px;
+  height: 100px;
+  border: none;
+  font-size: 25px;
+  margin-top: -50px;
+  margin-left: 400px;
+  display: inline;
+}
+.buttoned:hover {
+  background-color: white;
+  color: #ff4d01;
+  transition: 1s;
+  border: black 2px, solid;
+}
+.butoned {
+  background-color: white;
+  color: black;
+  width: 200px;
+  height: 100px;
+  border: black, 2px solid;
+  font-size: 25px;
+  margin-left: 50px;
+  display: inline;
+}
+.butoned:hover {
+  background-color: black;
+  color: white;
+  transition: 1s;
+  border: white, 2px solid;
+}
+.qorad {
+  margin-left: 1450px;
+  margin-top: -50px;
+  border: black, 2px solid;
+  width: 50px;
+  height: 50px;
+}
+.sabzid {
+  margin-left: 1530px;
+  margin-top: -50px;
+  background-color: #ff4d01;
+  width: 50px;
+  height: 50px;
+}
+.qorad:hover {
+  transition: 1s;
+  background-color: #605e5d;
+}
+.sabzid:hover {
+  transition: 1s;
+  background-color: orange;
+}
+.IMA {
+  margin-top: 150px;
+  margin-left: 150px;
+}
+.co7ntainer {
+  width: 1900px;
+  height: 629.984375px;
+}
+.chica {
+  font-size: 30px;
+  margin-top: -300px;
+  margin-left: 600px;
+}
+.bonnie {
+  color: #605e5d;
+  font-size: 20px;
+  margin-top: 20px;
+  margin-left: 600px;
+}
+.IM {
+  margin-top: 80px;
+  margin-left: 600px;
+}
+.incontainer {
+  margin-top: -450px;
+  margin-left: 1220px;
+}
+.lil {
+  font-size: 20px;
+  margin-top: 180px;
+  margin-left: 600px;
+}
+.lily {
+  color: #605e5d;
+  font-size: 15px;
+  margin-left: 590px;
+}
+.co8ntainer {
+  width: 1900px;
+  height: 899px;
+}
+.butoneds {
+  background-color: white;
+  color: black;
+  width: 200px;
+  height: 100px;
+  border: black, 2px solid;
+  font-size: 25px;
+  margin-left: 1000px;
+  display: inline;
+}
+.butoneds:hover {
+  background-color: black;
+  color: white;
+  transition: 1s;
+  border: white, 2px solid;
+}
+.I {
+  margin-left: 150px;
+  margin-top: 100px;
+}
+.oncontainer {
+  width: 562px;
+  height: 736px;
+  margin-left: 750px;
+  margin-top: -638px;
+}
+.n {
+  margin-top: 10px;
+  margin-right: 300px;
+}
+.a {
+  font-size: 25px;
+  margin-top: -230px;
+  margin-left: 250px;
+}
+.b {
+  margin-top: 90px;
+  margin-left: 250px;
+  color: #605e5d;
+}
+.na {
+  margin-top: 8px;
+}
+.ba {
+  margin-top: 120px;
+  margin-left: 250px;
+  color: #605e5d;
+}
+.c {
+  margin-left: 180px;
+  font-size: 25px;
+}
+.d {
+  margin-left: 260px;
+  color: #605e5d;
+}
+.footer {
+  background-color: #000000;
+  width: 1900px;
+  height: 651px;
+}
